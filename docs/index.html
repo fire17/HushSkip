@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HushSkip — Quiet video ads automatically</title>
+<meta name="description" content="Mute video ads in the focused player. Click Skip Ad as soon as it is available. Download the browser extension and optional NSH menu app.">
+<link rel="icon" href="logo.svg"><link rel="stylesheet" href="style.css">
+</head><body>
+<header class="wrap"><a class="brand" href="./"><img width="37" height="37" src="logo.svg" alt="">HushSkip</a>
+<nav><a href="#install" data-he="התקנה">Install</a><a href="#faq" data-he="שאלות">FAQ</a><a class="git" href="https://github.com/fire17/HushSkip">GitHub ↗</a>
+<button id="lang">עברית</button></nav></header>
+<main class="wrap">
+<section class="hero">
+<div class="intro"><div class="eyebrow"><i></i><span data-he="זיהוי מקומי במכשיר">ON-DEVICE DETECTION</span></div>
+<h1><span data-he="הסרט ממשיך.">Keep the video.</span><br><em data-he="הרעש נעלם.">Lose the noise.</em></h1>
+<p data-he="כשמופיעה פרסומת בנגן שבמיקוד, המערכת משתיקה אותה, לוחצת על דילוג כשהוא זמין ומחזירה את השמע למצב הקודם.">HushSkip mutes ads in the video you’re watching, clicks Skip Ad when it appears, then brings your sound back.</p>
+<div class="actions"><a class="button" href="#install"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span data-he="הורדת HushSkip">Get HushSkip</span></a>
+<a class="subtle playtest" href="test.html"><svg viewBox="0 0 24 24"><path d="M6 4v16l13-8z"/></svg><span data-he="בדיקת ניגון">Run a test</span></a></div>
+<div class="note" data-he="ללא חשבון, ללא מעקב וללא סוכן AI.">No account, no tracking, no AI agent.</div></div>
+<figure><a href="test.html" class="scene playtest" aria-label="Open playback demo">
+<img class="land" src="mountain.jpg" alt="A canoe floating under the sun on a mountain lake" width="1440" height="1020">
+<div class="tag"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9zM16 10l5 5m-5 0 5-5"/></svg><span data-he="הפרסומת הושתקה">Ad muted</span></div>
+<div class="play"><svg viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4v16l14-8z"/></svg></div>
+<div class="hud"><div class="timeline"></div>
+<div class="hudrow"><svg viewBox="0 0 24 24"><path d="M7 5v14m9-14v14" stroke-width="4"/></svg>
+<small>0:04 / 0:15</small><b data-he="דילוג אוטומטי">Auto skip</b><svg viewBox="0 0 24 24"><path d="M5 6v12l10-6zm14-1v14"/></svg></div></div>
+</a><figcaption><span data-he="הדגמה אינטראקטיבית">INTERACTIVE DEMO</span><div class="wave" aria-hidden="true"></div><span data-he="בדיקה שקטה">SILENT TEST</span></figcaption></figure>
+</section>
+<section id="install" class="section"><div class="eyebrow" data-he="01   /   תוסף לדפדפן">01  /  BROWSER</div>
+<h2 data-he="בחרו את הדפדפן שלכם.">Start with your browser.</h2>
+<p data-he="התוסף פועל בעצמו. מתקינים פעם אחת בכל דפדפן, מרעננים את לשונית הווידאו ומפעילים בדיקה.">The extension works on its own. Install it once per browser, refresh your video tab and run a check.</p>
+<div class="tabs" id="tabs">
+<button data-id="chrome">Chrome / Arc</button><button data-id="edge">Edge / Brave</button><button data-id="firefox">Firefox</button><button data-id="safari">Safari / iOS</button><button data-id="android">Android</button>
+</div>
+<div class="instructions"><div><h3 id="browser"></h3><a id="download" class="button" href="HushSkip-Chromium.zip">Download ZIP ↓</a><div class="note" id="size"></div></div>
+<ol id="steps"></ol></div>
+<a class="check" href="test.html?installed" id="check" data-he="התוסף כבר מותקן? בדקו אותו כאן ←">Already installed? Check the extension →</a>
+</section>
+<section class="section" id="desktop"><div class="eyebrow" data-he="02   /   תפריט מערכת לבחירה">02  /  OPTIONAL DESKTOP APP</div><h2 data-he="שליטה משורת התפריטים.">Put it in your menu bar.</h2>
+<p data-he="האפליקציה בנויה ב־Native Shell. לחצו על חיבור דפדפן, טענו את התוסף ושלטו בהשתקה ובדילוג מתפריט המחשב.">Use the Native Shell app to pause protection, adjust mute and skip, or run a test. Choose Connect browser and load the bundled extension to link it.</p>
+<div class="apps">
+<a href="https://github.com/fire17/HushSkip/releases/latest/download/HushSkip-macOS.zip"><b>macOS <span>↓</span></b><small>14+ · Apple silicon &amp; Intel · ZIP</small></a>
+<a href="https://github.com/fire17/HushSkip/releases/latest/download/HushSkip-Windows-x64.zip"><b>Windows <span>↓</span></b><small>10+ · x64 · ZIP</small></a>
+<a href="https://github.com/fire17/HushSkip/releases/latest/download/HushSkip-Linux-x64.tar.gz"><b>Linux <span>↓</span></b><small>GTK 4.14+ · x64 · TAR.GZ</small></a>
+</div>
+<div class="note" data-he="גרסאות בדיקה. גרסת Mac חתומה מקומית, ללא אישור נוטריוני של Apple. החבילות ל־Windows ול־Linux נבנו ללא בדיקת הרצה במערכות האלה.">Preview builds. The Mac app is ad hoc signed and has no Apple notarization. Windows and Linux packages haven’t been run on those systems.</div>
+</section>
+<section class="section" id="faq"><div class="eyebrow" data-he="שאלות נפוצות">FAQ</div>
+<details open><summary data-he="האם ההשתקה מתחילה לפני הפרסומת?">Can it mute before the ad starts?</summary><p data-he="כן, אם הנגן חושף סימן מוקדם. אחרת ההשתקה מתחילה בזיהוי הסימן הראשון, וייתכן שתשמעו את תחילת הפרסומת. דילוג אפשרי רק אם הנגן מציג כפתור זמין.">Yes, when a player gives an early cue. Otherwise muting starts at the first detectable signal, so you might hear the beginning. Skipping requires a visible, enabled button.</p></details>
+<details><summary data-he="באילו נגנים זה יעבוד?">Which players work?</summary><p data-he="המנוע מחפש סימנים מוכרים בנגני וידאו בדפדפן, כולל מבני נגן דומים ל־YouTube, Video.js ו־JW Player. אם אין סימן ברור או שהפרסומת משולבת בווידאו עצמו, ייתכן שלא תזוהה. אפליקציות וידאו עצמאיות אינן נתמכות.">HushSkip looks for ad states and controls in HTML video players, including YouTube-style, Video.js and JW Player layouts. Some ads are stitched into the stream or use inaccessible controls. Standalone streaming apps are outside the browser’s reach.</p></details>
+<details><summary data-he="למה צריך הרשאת גישה לאתרים?">Why does it need site access?</summary><p data-he="כדי למצוא נגני וידאו, גם במסגרות מוטמעות. הזיהוי מתבצע במכשיר. נשמרים הגדרות ומונים מקומיים בלבד. אפשר להגביל את הגישה בהגדרות הדפדפן.">To find players on different websites and inside embedded frames. Detection stays on your device. HushSkip stores preferences and local counts, with no analytics or page history. Limit its site access in your browser settings.</p></details>
+<details><summary data-he="איך עוצרים או מסירים?">How do I turn it off?</summary><p data-he="כבו את המתג בתוסף או בתפריט המחשב. להסרה מלאה, הסירו את החיבור בלחיצה ימנית על סמל התפריט, הסירו את התוסף ומחקו את האפליקציה.">Pause from the extension or the desktop menu. To uninstall, right-click the tray icon, choose Remove desktop link, remove the extension in your browser, then delete the app.</p></details>
+</section>
+</main>
+<footer class="wrap"><a class="brand" href="#"><img width="28" src="logo.svg" alt="">HushSkip</a><a href="https://github.com/fire17/HushSkip/releases">v1.0.0  ·  GitHub ↗</a></footer>
+<script src="site.js"></script></body></html>

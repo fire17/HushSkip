@@ -1,0 +1,6 @@
+.DS_Store
+dist/
+out/
+bridge/files/
+*.log
+__pycache__/

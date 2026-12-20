@@ -1,0 +1,9 @@
+{
+  "name": "HushSkip", "id": "io.github.fire17.hushskip", "version": "1.0.0", "build": 1, "icon":"icon.svg",
+  "singleInstance": true, "macos": {"activationPolicy":"accessory"},
+  "capabilities": {
+    "process":{"execute":["asset:/@app/bridge","asset:/@app/bridge.exe"]},
+    "fs":{"read":["${dataDir}"],"write":["${dataDir}"]},
+    "openUrl":{"schemes":["https"]},"windows":true,"application":true
+  }
+}

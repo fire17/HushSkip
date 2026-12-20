@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Playback test · HushSkip</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="test.css"><link rel="icon" href="logo.svg"></head>
+<body><main>
+<header><img src="logo.svg" width="35" height="35" alt=""> HushSkip <a id="lang" href="?he">עברית</a></header>
+<h1 id="title">Playback test</h1>
+<p id="intro">A silent clip with a simulated ad. Keep the player in focus.</p>
+<div id="stage" data-video-player>
+  <video playsinline preload="auto" src="sample.webm" loop></video>
+  <small id="phase">READY</small><strong id="sound">♫</strong>
+  <button id="skip" type="button" hidden disabled>Skip Ad</button>
+</div>
+<ol><li id="first">Muted before the simulated ad</li><li id="second">Clicked the available skip button</li><li id="third">Restored the original sound setting</li></ol>
+<button id="run" type="button">Run test</button>
+<p id="result" aria-live="polite"></p>
+<a id="mode" href="?installed">Test the installed extension instead</a>
+</main><script src="engine.js"></script><script src="test.js"></script></body></html>
