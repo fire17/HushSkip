@@ -54,6 +54,11 @@ For a local Chromium binary, set CHROME_BIN. For a universal Mac build on Apple 
 
 The browser tests run the actual unpacked extension against a silent video fixture with scripted ad cues. They cover mute timing, enabled and disabled controls, unrelated buttons, focus changes, manual override, storage toggles, Hebrew, removal and restoration. NSH tests exercise the desktop interface. The optional TEST_BRIDGE variable points to a local build of the bridge for exercising its native messaging connection in an isolated Chromium profile.
 
-This release was run on Apple silicon and Chromium. Windows, Intel Mac and Linux binaries are packaged for testing. Live ad behavior varies with each site's current player. Firefox, Safari and Android distribution paths are experimental.
+### Release checks
+
+- Apple silicon with macOS 14.4, NSH 0.10.1 and Chromium passed the fixture tests, including the public installed-extension check, native pause and resume, and the desktop request to open the extension test. To repeat the link checks on macOS after packaging, run `python3 tests/desktop_link.py`. This uses a disposable browser profile and the public test page.
+- Firefox 150.0.2 ran the temporary extension on a test player with a disabled skip button. The video muted, the button received one click after it was enabled, and the video unmuted. Mozilla’s web-ext lint reported no errors and two compatibility warnings about the optional data collection declaration in older browsers.
+- The userscript passed the three playback checks on Firefox 150.0.2 and WebKit 26.4 using a mobile-sized viewport. Run `python3 -m playwright install firefox webkit` and `python3 tests/portability.py` to repeat. Installing a script through a mobile extension manager on a physical device remains untested.
+- Windows, Intel Mac and Linux binaries are packaged for testing. Live ad behavior varies with each site's current player. No live ad inventory was used in these checks.
 
 [Chrome installation guide](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world) · [Firefox temporary installation](https://extensionworkshop.com/documentation/develop/temporary-installation-in-firefox/) · [Native messaging](https://developer.chrome.com/docs/extensions/develop/concepts/native-messaging)
